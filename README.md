@@ -6,9 +6,9 @@
 
 An entry for the make.fun contest "The Funniest One-Line Excuse for Wearing Pajamas All Day". The program writes a single line to `entry.txt`:
 
-> The drawer with my real clothes has had a wasp in it since Thursday, and at this point he's building equity.
+> At 9 this morning I told my neighbor Bev I was just about to get dressed. She's been on that porch for seven hours. I can wait.
 
-Length: 108 characters (limit 200).
+127 characters (limit 200).
 
 ## Run it
 
@@ -20,7 +20,7 @@ Node >= 22.6 with type stripping also works (`node --experimental-strip-types ma
 
 ## Why this line works
 
-The excuse starts from a specific, believable domestic incident: one wasp, one drawer, since Thursday. That "since Thursday" is what makes the excuse feel lived-in rather than invented, because it sounds like someone who has been counting the days, and the pajamas themselves are never mentioned, only implied by the "real clothes" nobody can reach, so nothing is confessed. It then escalates the wasp from pest to property stakeholder, so the longer the standoff runs, the stronger his claim gets. The punchline lands in deadpan legal-financial language ("building equity"), which treats an absurd situation with the calm of a mortgage statement.
+The excuse is a commitment trap: a throwaway 9am promise to a named neighbor, Bev, has quietly escalated into a seven-hour porch standoff. The specific 9am timestamp and the neighbor having a name make the standoff feel witnessed and counted, not like a generic excuse anyone could give. Getting dressed now would concede that "just about to" was a lie, so changing clothes means losing face in front of the one person who has been keeping count. That turns staying in pajamas from laziness into stubborn principle, which is a far funnier motive than being tired or cozy. The deadpan closer, "I can wait.", lands the joke: the speaker would rather skip pants indefinitely than blink first, and is fully committed to outwaiting Bev.
 
 ## License
 
